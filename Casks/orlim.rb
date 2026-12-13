@@ -1,6 +1,6 @@
 cask "orlim" do
-  version "2.1.2,63"
-  sha256 "a168052123b22afccecf52a30da24936539a0c34812c8c0042fc1a0a12614910"
+  version "2.1.111,64"
+  sha256 "27ba071c3f9a4ae0cc46221a7f0faa65ba79b4df285c614d089bc9924933bb0f"
 
   url "https://github.com/Jambo-company/orlim-releases/releases/download/v#{version.csv.first}-#{version.csv.second}/Orlim-#{version.csv.first}-#{version.csv.second}-mac-universal.dmg",
       verified: "github.com/Jambo-company/orlim-releases/"
